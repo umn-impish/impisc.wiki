@@ -7,7 +7,7 @@ In broad strokes, they are:
 1. Create a new branch
 2. Contribute to the branch, add small commits with messages.
 3. **Write tests!** These can be during your initial coding or afterwards. We use [pytest](https://docs.pytest.org/en/stable/) for Python testing. There is a wiki page on how to use `pytest`. Testing other things like `systemd` units is more difficult. Those can be validated by testing on the actual hardware.
-4. Format the code in a standard way. For Python code, we run [`ruff`](https://docs.astral.sh/ruff/). You need to use the `--check` and `--format` arguments.
+4. Format the code in a standard way. For Python code, we run [`ruff`](https://docs.astral.sh/ruff/). You need to use the `check` and `format` arguments.
 5. Once you are happy with your branch, and it includes...
     - tests
     - descriptive commits
