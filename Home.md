@@ -5,5 +5,6 @@ Here are useful guides on...
 - how to contribute
 - ... probably more!
 
+## [Connecting to IMPISH](https://github.com/umn-impish/impisc/wiki/Connecting-to-IMPISH)
 ## [Contribution guide](https://github.com/umn-impish/impisc/wiki/Contribution-guide)
 ## [`pytest` howto guide](https://github.com/umn-impish/impisc/wiki/How-to:-testing-with-pytest)
