@@ -5,10 +5,11 @@ Here are useful guides on...
 - how to contribute
 - ... probably more!
 
+## Operations
+- [Read-only or writable filesystem for the Pi](https://github.com/umn-impish/impisc/wiki/Making-the-Pi-OS-filesystem-read-only-or-writable)
+- [How to take & parse debug data](https://github.com/umn-impish/impisc/wiki/Taking-debug-data)
+
 ## Development 
 - [Connecting to IMPISH](https://github.com/umn-impish/impisc/wiki/Connecting-to-IMPISH)
 - [Contribution guide](https://github.com/umn-impish/impisc/wiki/Contribution-guide)
 - [`pytest` howto guide](https://github.com/umn-impish/impisc/wiki/How-to:-testing-with-pytest)
-
-## Flight operations
-- [Read-only or writable filesystem for the Pi](https://github.com/umn-impish/impisc/wiki/Making-the-Pi-OS-filesystem-read-only-or-writable)
