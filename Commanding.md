@@ -22,8 +22,12 @@ We have defined three "classes" of commands:
 * `unsafe`: commands that are not explicitly defined in either of the other two classes. The execution of these commands requires an `unlock` command to be sent separately preceding one of these commands.
 
 
-# `scommand`
+# Commanding during development
+
+## `scommand`
 StarSpec sent us their suite of tools designed to emulate communications (telemetry and commanding) during flight: `flightsim`.
 A GUI tool called `scommand` is included in this package.
 Their README explains the details of how to configure the various config files to work with their system.
 However, we don't need to worry about most of it since we are only sending strings to be executed in the shell.
+
+## `tcommand`
