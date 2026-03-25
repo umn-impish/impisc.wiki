@@ -33,7 +33,6 @@ For handling data transfer between the ground station and IMPISH, an instance of
 
 A GUI tool called `scommand` is included in this suite.
 Their README explains the details of how to configure the various config files to work with their system.
-However, we don't need to worry about most of their config system since we are only sending strings to be executed in the shell.
 `scommand` runs on the ground station and operates by sending commands through `flightsim`.
 
 ### How to use:
