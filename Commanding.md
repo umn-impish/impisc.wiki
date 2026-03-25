@@ -15,6 +15,8 @@ Two "pseudo-commands" are defined that interface with the locking system:
 * `lock`: locks the execution of `unsafe` commands after issuing `unlock`. It does nothing if the system is already locked.
 
 They are pseudo-commands in the sense that they aren't actually executed in the shell and are handled only within `command_router`.
+The timeout is defined as an environment variable in `impisc/services/variables.env` by `COMMAND_UNLOCK_TIMEOUT`.
+We will probably need to tweak the value once we get more information from StarSpec about network latency.
 
 ## Command classes
 We have defined three "classes" of commands:
