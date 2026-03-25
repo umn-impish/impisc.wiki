@@ -6,6 +6,7 @@ You can debug either spectrum or waveform data. The data gets saved to `/data/de
 
 # Setup for both cases
 Both spectrum and debug mode have the same initial setup.
+0. Reset to a known state: run `stop_science` to power things off.
 1. Turn on the DAQBOX and channels you want to debug, e.g.
 ```bash
 toggle_power bias on
