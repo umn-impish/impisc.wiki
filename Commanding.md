@@ -60,9 +60,10 @@ We have two groups defined:
 * `arbcmd`: this defines a text box for sending arbitrary commands to IMPISH.
 
 ## `tcommand`
-This is our dead-simple, custom tool meant as a substitute for `scommand`, mainly for convenience purposes.
+This is a custom tool meant as a substitute for `scommand` for **testing only**.
 It is a command-line interface (CLI) tool that allows one to send commands to IMPISH with keyboard input without having to setup and use `scommand` from the ground station.
 Currently, it must be ran on IMPISH, so it forgoes the `flightsim` interface.
+It doesn't comply with the `flightsim` communication protocol.
 
 ### How to use:
 Simply type each command into the terminal and hit "Enter" to send it to IMPISH.
