@@ -7,13 +7,14 @@ This means one **shall not** execute more than one command by separating them by
 
 ## (Un)locking
 All commands received by IMPISH are sent to `command_router`, which handles the logic for the incoming strings.
-We have a locking system that controls when `unsafe` (defined below) commands can be executed; this is to prevent accidentally doing something dangerous and to make the user think about their actions when issuing the command.
+We have a locking system that controls when `unsafe` (defined below) commands can be executed; this is to prevent accidentally doing something dangerous and to make the user think about their actions before issuing a command.
 If an `unsafe` command is issued while the system is locked, it is ignored.
-Two "pseudo-commands" are defined that interface with the locking system:
-* `unlock`: allows execution of a single `unsafe` command during a specified timeout window. The system re-locks after a the unsafe command is executed or the timeout expires.
-* `lock`: locks the execution of `unsafe` commands after issuing `unlock`.
 
-They are pseudo-commands in the sense that they aren't actually executed in the shell and are handled only within the `command_router`.
+Two "pseudo-commands" are defined that interface with the locking system:
+* `unlock`: allows execution of a single `unsafe` command within a specified timeout window. The system re-locks either after the unsafe command is executed or the timeout expires.
+* `lock`: locks the execution of `unsafe` commands after issuing `unlock`. It does nothing if the system is already locked.
+
+They are pseudo-commands in the sense that they aren't actually executed in the shell and are handled only within `command_router`.
 
 ## Command classes
 We have defined three "classes" of commands:
@@ -26,8 +27,15 @@ We have defined three "classes" of commands:
 
 ## `scommand`
 StarSpec sent us their suite of tools designed to emulate communications (telemetry and commanding) during flight: `flightsim`.
-A GUI tool called `scommand` is included in this package.
+For handling data transfer between the ground station and IMPISH, an instance of `flightsim` is always running on the ground station.
+
+A GUI tool called `scommand` is included in this suite.
 Their README explains the details of how to configure the various config files to work with their system.
-However, we don't need to worry about most of it since we are only sending strings to be executed in the shell.
+However, we don't need to worry about most of their config system since we are only sending strings to be executed in the shell.
+`scommand` runs on the ground station and operates by sending commands through `flightsim`.
 
 ## `tcommand`
+This is our dead-simple, custom tool meant as a substitute for `scommand`, mainly for convenience purposes.
+It is a command-line interface (CLI) tool that allows one to send commands to IMPISH with keyboard input without having to setup and use `scommand` from the ground station.
+Currently, it must be ran on IMPISH, so it forgoes the `flightsim` interface.
+To use it, simply type each command into the terminal and hit "Enter" to send it to IMPISH.
