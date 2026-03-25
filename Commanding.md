@@ -39,3 +39,9 @@ This is our dead-simple, custom tool meant as a substitute for `scommand`, mainl
 It is a command-line interface (CLI) tool that allows one to send commands to IMPISH with keyboard input without having to setup and use `scommand` from the ground station.
 Currently, it must be ran on IMPISH, so it forgoes the `flightsim` interface.
 To use it, simply type each command into the terminal and hit "Enter" to send it to IMPISH.
+
+
+# Commanding during flight
+
+Currently, it's unclear exactly how we're going to send our commands to StarSpec, but we will update this page once we have more info.
+Considering `flightsim` is supposed to emulate flight systems, it shouldn't be too different from what we are doing during development.
