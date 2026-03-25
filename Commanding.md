@@ -37,16 +37,17 @@ However, we don't need to worry about most of their config system since we are o
 `scommand` runs on the ground station and operates by sending commands through `flightsim`.
 
 ### How to use:
-Note: you must be physically at the ground station computer in the lab to use `scommand`, and all following instructions are to be performed on the ground station.
-1. Ensure that `flightsim.service` is running by executing `sudo systemctl start flightsim.service`
-2. Navigate to `/home/impish/fsim/bin/`
-3. Start `scommand` by executing `./scommand`, and the GUI should pop up
-4. Verify the connection to IMPISH is open by examining the status at the bottom of the window
+Note: you must be **physically at the ground station computer** in the lab to use `scommand`, and all following instructions are to be performed on the ground station.
+1. Open a terminal
+2. Ensure that `flightsim.service` is running by executing `sudo systemctl start flightsim.service`
+3. Navigate to `/home/impish/fsim/bin/`
+4. Start `scommand` by executing `./scommand`, and the GUI should pop up
+5. Verify the connection to IMPISH is open by examining the status at the bottom of the window
   - If the "Destination" is "Down" then `command_router` is not running on IMPISH. Logon to IMPISH and try running `sudo systemctl restart command-router.service` in attempt to make it work.
-5. In the left side bar, click `gencmd`
-6. Near the top middle, click the radio button next to `impish:gencmd`, and a text box should appear below it
-7. Type whatever command you want to send to IMPISH in the text box, then click "Send Command" at the bottom right to send it
-8. You can use Grafana to monitor responses from IMPISH
+6. In the left side bar, click `gencmd`
+7. Near the top middle, click the radio button next to `impish:gencmd`, and a text box should appear below it
+8. Type whatever command you want to send to IMPISH in the text box, then click "Send Command" at the bottom right to send it
+9. You can use Grafana to monitor responses from IMPISH
 
 ### How `flightsim` and `scommand` are configured
 You can read the `flightsim` README for detail, but this section briefly documents how we have configured it to work with IMPISH.
@@ -57,7 +58,7 @@ There are three files that define the commanding configuration in `flightsim` (t
 
 We have two groups defined:
 * `special`: we explicitly defined our special commands (explained above) so that StarSpec can easily send any of them without needing to contact us first; e.g. if they need to shutdown IMPISH for whatever reason, they can do so safely by issuing the command rather than abruptly cutting power.
-* `arbcmd`: this defines just a text box for sending arbitrary commands to IMPISH.
+* `arbcmd`: this defines a text box for sending arbitrary commands to IMPISH.
 
 ## `tcommand`
 This is our dead-simple, custom tool meant as a substitute for `scommand`, mainly for convenience purposes.
