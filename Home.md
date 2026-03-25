@@ -10,6 +10,7 @@ Here are useful guides on...
 - [How to take & parse debug data](https://github.com/umn-impish/impisc/wiki/Taking-debug-data)
 
 ## Development 
+- [Commanding](https://github.com/umn-impish/impisc/wiki/Commanding)
 - [Connecting to IMPISH](https://github.com/umn-impish/impisc/wiki/Connecting-to-IMPISH)
 - [Contribution guide](https://github.com/umn-impish/impisc/wiki/Contribution-guide)
 - [`pytest` howto guide](https://github.com/umn-impish/impisc/wiki/How-to:-testing-with-pytest)
