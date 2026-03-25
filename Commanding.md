@@ -50,7 +50,14 @@ Note: you must be physically at the ground station computer in the lab to use `s
 
 ### How `flightsim` and `scommand` are configured
 You can read the `flightsim` README for detail, but this section briefly documents how we have configured it to work with IMPISH.
+There are three files that define the commanding configuration in `flightsim` (they all live in `/home/impish/fsim/config/cmd/`):
+* `FLIGHTSIM.exp`: this file defines the experiments to interface with `flightsim`; for our purposes, it tells `flightsim` what file to read the command definitions from (`impish.rcf`).
+* `FLIGHTSIM.routes`: this file defines the IP, port, and command "type" (string or packet; we're using strings). The IP is the IMPISH network IP and the port is the port the `command-router` TCP socket is listening on.
+* `impish.rcf`: this file had to be created and defines the IMPISH commanding scheme within `scommand`.
 
+We have two groups defined:
+* `special`: we explicitly defined our special commands (explained above) so that StarSpec can easily send any of them without needing to contact us first; e.g. if they need to shutdown IMPISH for whatever reason, they can do so safely by issuing the command rather than abruptly cutting power.
+* `arbcmd`: this defines just a text box for sending arbitrary commands to IMPISH.
 
 ## `tcommand`
 This is our dead-simple, custom tool meant as a substitute for `scommand`, mainly for convenience purposes.
