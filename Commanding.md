@@ -34,11 +34,29 @@ Their README explains the details of how to configure the various config files t
 However, we don't need to worry about most of their config system since we are only sending strings to be executed in the shell.
 `scommand` runs on the ground station and operates by sending commands through `flightsim`.
 
+### How to use:
+Note: you must be physically at the ground station computer in the lab to use `scommand`, and all following instructions are to be performed on the ground station.
+1. Ensure that `flightsim.service` is running by executing `sudo systemctl start flightsim.service`
+2. Navigate to `/home/impish/fsim/bin/`
+3. Start `scommand` by executing `./scommand`, and the GUI should pop up
+4. Verify the connection to IMPISH is open by examining the status at the bottom of the window
+  - If the "Destination" is "Down" then `command_router` is not running on IMPISH. Logon to IMPISH and try running `sudo systemctl restart command-router.service` in attempt to make it work.
+5. In the left side bar, click `gencmd`
+6. Near the top middle, click the radio button next to `impish:gencmd`, and a text box should appear below it
+7. Type whatever command you want to send to IMPISH in the text box, then click "Send Command" at the bottom right to send it
+8. You can use Grafana to monitor responses from IMPISH
+
+### How `flightsim` and `scommand` are configured
+You can read the `flightsim` README for detail, but this section briefly documents how we have configured it to work with IMPISH.
+
+
 ## `tcommand`
 This is our dead-simple, custom tool meant as a substitute for `scommand`, mainly for convenience purposes.
 It is a command-line interface (CLI) tool that allows one to send commands to IMPISH with keyboard input without having to setup and use `scommand` from the ground station.
 Currently, it must be ran on IMPISH, so it forgoes the `flightsim` interface.
-To use it, simply type each command into the terminal and hit "Enter" to send it to IMPISH.
+
+### How to use:
+Simply type each command into the terminal and hit "Enter" to send it to IMPISH.
 
 
 # Commanding during flight
