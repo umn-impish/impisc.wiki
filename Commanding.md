@@ -43,8 +43,8 @@ Note: you must be **physically at the ground station computer** in the lab to us
 4. Start `scommand` by executing `./scommand`, and the GUI should pop up
 5. Verify the connection to IMPISH is open by examining the status at the bottom of the window
   - If the "Destination" is "Down" then `command_router` is not running on IMPISH. Logon to IMPISH and try running `sudo systemctl restart command-router.service` to make it work.
-6. In the left side bar, click `gencmd`
-7. Near the top middle, click the radio button next to `impish:gencmd`, and a text box should appear below it
+6. In the left side bar, click `arbcmd`
+7. Near the top middle, click the radio button next to `impish:arbcmd`, and a text box should appear below it
 8. Type whatever command you want to send to IMPISH in the text box, then click "Send Command" at the bottom right to send it
 9. You can use Grafana to monitor responses from IMPISH
 
