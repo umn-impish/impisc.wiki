@@ -49,7 +49,7 @@ Note: you must be **physically at the ground station computer** in the lab to us
 9. You can use Grafana to monitor responses from IMPISH
 
 ### How `flightsim` and `scommand` are configured
-You can read the `flightsim` README for detail, but this section briefly documents how we have configured it to work with IMPISH.
+You can read the [`flightsim` README](https://drive.google.com/file/d/1gct4yCfkkNETC_Y5aEO_IgdRPYZnnZmR/view?usp=sharing) for detail, but this section briefly documents how we have configured it to work with IMPISH.
 There are three files that define the commanding configuration in `flightsim` (they all live in `/home/impish/fsim/config/cmd/`):
 * `FLIGHTSIM.exp`: this file defines the experiments to interface with `flightsim`; for our purposes, it tells `flightsim` what file to read the command definitions from (`impish.rcf`).
 * `FLIGHTSIM.routes`: this file defines the IP, port, and command "type" (string or packet; we're using strings). The IP is the IMPISH network IP and the port is the port the `command-router` TCP socket is listening on.
