@@ -12,6 +12,9 @@ Both spectrum and debug mode have the same initial setup.
 ```bash
 toggle_power bias on
 toggle_power 1 on
+toggle_power 2 on
+toggle_power 3 on
+toggle_power 4 on
 toggle_power daqbox on
 ```
 2. Set the bias voltage you want e.g. `set_bias -v 38`
