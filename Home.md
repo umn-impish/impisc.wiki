@@ -5,6 +5,9 @@ Here are useful guides on...
 - how to contribute
 - ... probably more!
 
+## Ground analysis
+- [Setting up `impisc` for analysis](https://github.com/umn-impish/impisc/wiki/Configuring-a-Python-analysis-environment)
+
 ## Operations
 - [Read-only or writable filesystem for the Pi](https://github.com/umn-impish/impisc/wiki/Making-the-Pi-OS-filesystem-read-only-or-writable)
 - [How to take & parse debug data](https://github.com/umn-impish/impisc/wiki/Taking-debug-data)
