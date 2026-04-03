@@ -18,9 +18,10 @@ toggle_power 4 on
 toggle_power daqbox on
 ```
 2. Set the bias voltage you want e.g. `set_bias -v 38`
-3. Configure the DAQBOX network: `setup_daqbox_network enp1s0`
-4. Recalibrate the DAQBOX baselines: `recalibrate_daqbox`. This will take about 10 seconds.
-5. Configure the DAQBOX configuration file to your liking: edit `/data/config/daqbox_config.json`.
+3. **Wait for the bias voltage to stabilize**
+4. Configure the DAQBOX network: `setup_daqbox_network enp1s0`
+5. Recalibrate the DAQBOX baselines: `recalibrate_daqbox`. This will take about 10 seconds.
+6. Configure the DAQBOX configuration file to your liking: edit `/data/config/daqbox_config.json`.
 
 # Acquiring and reading spectrum data
 1. Run the `debug_daqbox_spectrum` script with a single argument, the number of frames to save:
