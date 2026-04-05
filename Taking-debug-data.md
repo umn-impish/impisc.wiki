@@ -28,8 +28,9 @@ When you are done taking data, **please bzip compress your files and copy them o
 Then, upload them [to Google Drive](https://drive.google.com/drive/u/1/folders/1q2o4z-jazfh-qTdINI1maBsazpOK5bq6) for safe keeping.
 Here is an example of how you can compress/decompress the data:
 ```bash
-# I want all debug spectra and waveforms taken on the 89th day of 2026 from 3pm to 6pm
 cd /data/debug
+
+# I want all debug spectra and waveforms taken on the 89th day of 2026 from 3pm to 6pm
 tar -cjvf my-data.tar.bz2 debug-{spectrum,waveform}_2026-089-{15,16,17,18}-*
 
 # Now copy it over to your computer.
