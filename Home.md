@@ -3,6 +3,7 @@ Welcome to the impisc wiki!
 Here are useful guides on...
 - code structure
 - how to contribute
+- commanding
 - ... probably more!
 
 ## Ground analysis
