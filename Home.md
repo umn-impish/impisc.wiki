@@ -15,6 +15,6 @@ Here are useful guides on...
 
 ## Development 
 - [Commanding](https://github.com/umn-impish/impisc/wiki/Commanding)
-- [Connecting to IMPISH](https://github.com/umn-impish/impisc/wiki/Connecting-to-IMPISH)
+- [Connecting to IMPISH ground clone](https://github.com/umn-impish/impisc/wiki/Connecting-to-the-IMPISH-ground-clone)
 - [Contribution guide](https://github.com/umn-impish/impisc/wiki/Contribution-guide)
 - [`pytest` howto guide](https://github.com/umn-impish/impisc/wiki/How-to:-testing-with-pytest)
