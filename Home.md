@@ -10,8 +10,9 @@ Here are useful guides on...
 - [Setting up `impisc` for analysis](https://github.com/umn-impish/impisc/wiki/Configuring-a-Python-analysis-environment)
 
 ## Operations
-- [Read-only or writable filesystem for the Pi](https://github.com/umn-impish/impisc/wiki/Making-the-Pi-OS-filesystem-read-only-or-writable)
+- [How to take & parse nominal data](https://github.com/umn-impish/impisc/wiki/Flight-data-acquisition)
 - [How to take & parse debug data](https://github.com/umn-impish/impisc/wiki/Taking-debug-data)
+- [Read-only or writable filesystem for the Pi](https://github.com/umn-impish/impisc/wiki/Making-the-Pi-OS-filesystem-read-only-or-writable)
 
 ## Development 
 - [Commanding](https://github.com/umn-impish/impisc/wiki/Commanding)
