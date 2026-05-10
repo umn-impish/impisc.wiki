@@ -61,7 +61,7 @@ The format is different from the native DAQBOX format.
 It is a fixed-size record, but the size depends on the current system configuration.
 This is because the science data can be optionally rebinned.
 The rebinning is defined by an environment variable in `variables.env`.
-(TODO: INSERT IMAGE OF DATA FLOW)
+<img width="837" height="369" alt="image" src="https://github.com/user-attachments/assets/b3058b6e-7ead-4b8b-9278-3f819494465d" />
 
 The files can be read in a similar way to what is described in the [taking debug data](https://github.com/umn-impish/impisc/wiki/Taking-debug-data#acquiring-and-reading-spectrum-data) guide,
     with a few substitutions:
@@ -87,9 +87,9 @@ class ScienceRecord(ctypes.LittleEndianStructure):
     )
 ```
 
-The records can then be read into a `numpy.ndarray`,
+The records can then be parsed into a `numpy.ndarray`,
     an `astropy.Quantity`,
-    or an `ndcube` object if you wanna figure that out.
+    or an `ndcube` object (if you wanna figure that out).
 
 #### Struct details
 Each record from the science control contains the following:
