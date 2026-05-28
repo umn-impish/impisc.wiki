@@ -15,7 +15,7 @@ Two "pseudo-commands" are defined that interface with the locking system:
 * `lock`: locks the execution of `unsafe` commands after issuing `unlock`. It does nothing if the system is already locked.
 
 They are pseudo-commands in the sense that they aren't actually executed in the shell and are handled only within `command_router`.
-The timeout is the environment variable `COMMAND_UNLOCK_TIMEOUT` defined in [`impisc/services/variables.env`](https://github.com/umn-impish/impisc/blob/b90d06bee4fdee50d27fee13015393cca20d6a04/services/variables.env).
+The timeout is the environment variable `COMMAND_UNLOCK_TIMEOUT` defined in [`variables.env`](https://github.com/umn-impish/impisc/blob/b90d06bee4fdee50d27fee13015393cca20d6a04/services/variables.env).
 
 ## Command classes
 We have defined three "classes" of commands:

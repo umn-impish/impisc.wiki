@@ -1,4 +1,4 @@
-Welcome to the impisc wiki!
+Welcome to the `impisc` wiki!
 
 Here are useful guides on...
 - code structure
