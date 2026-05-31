@@ -13,6 +13,7 @@ Here are useful guides on...
 - [How to take & parse nominal data](https://github.com/umn-impish/impisc/wiki/Science-data-acquisition)
 - [How to take & parse debug data](https://github.com/umn-impish/impisc/wiki/Taking-debug-data)
 - [Read-only or writable filesystem for the Pi](https://github.com/umn-impish/impisc/wiki/Making-the-Pi-OS-filesystem-read-only-or-writable)
+- [Command response format](https://github.com/umn-impish/impisc/wiki/Command-response-format)
 
 ## Development 
 - [Commanding](https://github.com/umn-impish/impisc/wiki/Commanding)
