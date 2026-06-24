@@ -1,5 +1,3 @@
-# How we are handling commands
-
 ## The golden rule
 **Only send one command at a time.**
 This means one **shall not** execute more than one command by separating them with a semicolon `;`, or the conditional `&&` and `||` operators.
